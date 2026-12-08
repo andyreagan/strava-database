@@ -58,10 +58,12 @@
   // ── UNIVERSE BAR + FOOTER ────────────────────────────────────────────────
   const FITNESS = 'https://andyreagan.com/fitness.html';   // landing page listing the sites below
   const SITES = [
+    ['home',     'Home',     'https://health.andyreagan.com/'],
     ['garmin',   'Garmin',   'https://garmin.andyreagan.com/'],
     ['whoop',    'WHOOP',    'https://whoop.andyreagan.com/'],
     ['strava',   'Strava',   'https://strava.andyreagan.com/'],
-    ['health',   'Bloodwork','https://health.andyreagan.com/'],
+    ['strength', 'Strength', 'https://strength.andyreagan.com/'],
+    ['health',   'Bloodwork','https://labs.andyreagan.com/'],
     ['training', 'Training', 'https://training.andyreagan.com/'],
   ];
   const meta = n => (document.querySelector(`meta[name="${n}"]`) || {}).content || '';
