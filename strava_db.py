@@ -90,6 +90,9 @@ def write_dotenv_tokens(access: str, refresh: str, path: Path = Path(".env")) ->
 # ---------------------------------------------------------------------------
 
 STRAVA_TOKEN_URL = "https://www.strava.com/oauth/token"
+# Strava is moving the API to https://v3.api.strava.com in early 2027 (date
+# TBA as of 2026-12; the earlier api-v3.strava.com / 2027-01-04 plan was
+# withdrawn and that host will never exist). Keep this until they confirm.
 STRAVA_API_BASE  = "https://www.strava.com/api/v3"
 
 # Short-term: 100 req / 15 min.  We back off at 90 to stay safe.
